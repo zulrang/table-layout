@@ -1,0 +1,39 @@
+{
+  "name": "@zulrang/table-layout",
+  "version": "0.1.0",
+  "description": "Content-aware column widths and placement for responsive text tables",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist",
+    "example.mjs"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "npm run build && node --test test/*.test.mjs",
+    "example": "npm run build && node example.mjs",
+    "prepack": "npm run build"
+  },
+  "devDependencies": {
+    "fast-check": "^5.0.1",
+    "typescript": "^7.1.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zulrang/table-layout.git"
+  },
+  "homepage": "https://github.com/zulrang/table-layout#readme",
+  "bugs": {
+    "url": "https://github.com/zulrang/table-layout/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
